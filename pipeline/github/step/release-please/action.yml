@@ -49,7 +49,7 @@ runs:
   using: composite
   steps:
     - id: app-token
-      uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
+      uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3
       with:
         client-id: ${{ inputs.app-id }}
         private-key: ${{ inputs.app-private-key }}
@@ -125,7 +125,7 @@ runs:
           }
 
     - id: attempt-1
-      uses: googleapis/release-please-action@551209b7dd10cb61b2fbcdce28aa097d1e689759 # v5
+      uses: googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc # v5
       continue-on-error: true
       with:
         token: ${{ steps.app-token.outputs.token }}
@@ -138,7 +138,7 @@ runs:
 
     - id: attempt-2
       if: steps.attempt-1.outcome == 'failure'
-      uses: googleapis/release-please-action@551209b7dd10cb61b2fbcdce28aa097d1e689759 # v5
+      uses: googleapis/release-please-action@27f1e904f8f8f51ba798e71484ab92895a74d0dc # v5
       with:
         token: ${{ steps.app-token.outputs.token }}
         config-file: ${{ inputs.config-file }}
