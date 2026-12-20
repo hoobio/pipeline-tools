@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.4.1](https://github.com/hoobio/pipeline-tools/compare/v2.4.0...v2.4.1) (2026-12-20)
+
+
+### Miscellaneous Chores
+
+* **deps:** pin dependencies ([#45](https://github.com/hoobio/pipeline-tools/issues/45)) ([d38461c](https://github.com/hoobio/pipeline-tools/commit/d38461c4763cf817743dd0ec6eb313e7afab1254))
+* **deps:** update all major dependencies (major) ([#46](https://github.com/hoobio/pipeline-tools/issues/46)) ([5223c83](https://github.com/hoobio/pipeline-tools/commit/5223c838861d23000d5fa52f6e5dbe1873407a80))
+* **deps:** update all non-major dependencies ([#50](https://github.com/hoobio/pipeline-tools/issues/50)) ([045aed5](https://github.com/hoobio/pipeline-tools/commit/045aed5971b5c337231390d4f91f52db849143a1))
+* **deps:** update all non-major dependencies ([#51](https://github.com/hoobio/pipeline-tools/issues/51)) ([8bf4d8b](https://github.com/hoobio/pipeline-tools/commit/8bf4d8b003f97431e3508faf753d28fe09af32dd))
+* **deps:** update amannn/action-semantic-pull-request digest to 2252a14 ([#49](https://github.com/hoobio/pipeline-tools/issues/49)) ([06d051f](https://github.com/hoobio/pipeline-tools/commit/06d051f7ca09e2fe38123137868e4ef07c86c61a))
+* enable Renovate and retire Dependabot version updates ([#39](https://github.com/hoobio/pipeline-tools/issues/39)) ([eb0aa4e](https://github.com/hoobio/pipeline-tools/commit/eb0aa4e730e430c46c06a4c5df4662d92497776b))
+
 ## [2.4.0](https://github.com/hoobio/pipeline-tools/compare/v2.3.2...v2.4.0) (2026-10-16)
 
 
